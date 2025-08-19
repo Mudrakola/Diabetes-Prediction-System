@@ -1,0 +1,19 @@
+{
+  "name": "diabetes-prediction",
+  "version": "1.0.0",
+  "description": "This repository contains the codebase for \"Multiple Disease Prediction Streamlit App\". The training notebooks &amp; the datasets are also provided in the respective folders.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mudrakola/Diabetes-Prediction-System.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Mudrakola/Diabetes-Prediction-System/issues"
+  },
+  "homepage": "https://github.com/Mudrakola/Diabetes-Prediction-System#readme"
+}
